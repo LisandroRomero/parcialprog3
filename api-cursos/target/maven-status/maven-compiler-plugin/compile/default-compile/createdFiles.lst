@@ -1,0 +1,14 @@
+com\cursos\api_cursos\entity\Estudiante.class
+com\cursos\api_cursos\controller\EstudianteController.class
+com\cursos\api_cursos\repository\CursoRepository.class
+com\cursos\api_cursos\service\ProfesorService.class
+com\cursos\api_cursos\config\DataInitializer.class
+com\cursos\api_cursos\ApiCursosApplication.class
+com\cursos\api_cursos\repository\EstudianteRepository.class
+com\cursos\api_cursos\controller\ProfesorController.class
+com\cursos\api_cursos\entity\Curso.class
+com\cursos\api_cursos\controller\CursoController.class
+com\cursos\api_cursos\repository\ProfesorRepository.class
+com\cursos\api_cursos\service\EstudianteService.class
+com\cursos\api_cursos\entity\Profesor.class
+com\cursos\api_cursos\service\CursoService.class
